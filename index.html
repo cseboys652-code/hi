@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Box</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+.box{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    width:350px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2{
+    margin-bottom:15px;
+    color:#003366;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    margin-bottom:10px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#0072ff;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0055cc;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>SEARCH BOX</h2>
+
+    <!-- FORM SUBMIT (IMPORTANT PART) -->
+    <form action="https://formsubmit.co/sivaraj82006@gmail.com" method="POST">
+
+        <!-- disables captcha -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <!-- redirect after submit (optional) -->
+        <input type="hidden" name="_next" value="https://google.com">
+
+        <input type="text" name="search_text" placeholder="Type anything..." required>
+
+        <button type="submit">Search</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
